@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /vps-guide/
+
+Sitemap: https://toolbbs.github.io/vps-guide/sitemap.xml
